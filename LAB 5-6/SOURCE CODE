@@ -1,0 +1,14 @@
+#include <stdio.h>
+#define PI 3.14
+#define NUM 10
+
+int main()
+{
+    // Printing a constant value
+    printf("Value of PI = %.2f\n", PI);
+    printf("Number = %d", NUM);
+
+    /* This is a multi-line
+       comment in C */
+    return 0;
+}
