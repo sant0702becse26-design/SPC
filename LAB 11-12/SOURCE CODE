@@ -1,0 +1,23 @@
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    float b = 5.5;
+    char c = 'A';
+    double d = 20.55;
+    short int x = 5;
+    long int y = 1000;
+
+    printf("Size of int = %zu bytes\n", sizeof(a));
+    printf("Size of float = %zu bytes\n", sizeof(b));
+    printf("Size of char = %zu bytes\n", sizeof(c));
+    printf("Size of double = %zu bytes\n", sizeof(d));
+    printf("Size of short int = %zu bytes\n", sizeof(x));
+    printf("Size of long int = %zu bytes\n", sizeof(y));
+
+    printf("Sum = %.2f", a + b);
+
+    return 0;
+}
+
